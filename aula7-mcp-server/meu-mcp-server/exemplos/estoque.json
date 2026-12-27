@@ -1,0 +1,17 @@
+[
+  {
+    "nome": "Caderno",
+    "preco": 25.9,
+    "quantidade": 20
+  },
+  {
+    "nome": "Caneta azul",
+    "preco": 2.5,
+    "quantidade": 3
+  },
+  {
+    "nome": "Lápis nº 2",
+    "preco": 1.2,
+    "quantidade": 48
+  }
+]

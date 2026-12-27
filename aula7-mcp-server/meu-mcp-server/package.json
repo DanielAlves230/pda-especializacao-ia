@@ -1,0 +1,21 @@
+{
+  "name": "mcp-estoque-papelaria",
+  "version": "0.2.0",
+  "private": true,
+  "type": "module",
+  "description": "MCP server somente leitura para o estoque da papelaria.",
+  "scripts": {
+    "build": "tsc",
+    "start": "node build/index.js",
+    "test": "npm run build && node --test tests/*.test.mjs"
+  },
+  "engines": { "node": ">=22" },
+  "dependencies": {
+    "@modelcontextprotocol/server": "^2.1.0",
+    "zod": "^4.2.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "^5.9.0"
+  }
+}
